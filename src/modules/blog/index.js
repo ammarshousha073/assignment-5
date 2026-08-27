@@ -1,0 +1,1 @@
+export {default as blogcontroller} from './blog.controller.js'
